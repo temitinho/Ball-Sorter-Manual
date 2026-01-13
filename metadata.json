@@ -1,0 +1,5 @@
+{
+  "name": "Manual ball sorter",
+  "description": "A physics-based puzzle game where you control a central gate using mouse movement to sort colored balls into their designated zones.",
+  "requestFramePermissions": []
+}
